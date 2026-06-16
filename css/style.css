@@ -1,0 +1,155 @@
+/* Parte de estilização do projeto */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+    transition: background 0.3s, color 0.3s;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #333;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-grow: 1;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Botão de Tema */
+#temaBtn {
+    background: #555;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#temaBtn:hover {
+    background: #777;
+}
+
+main {
+    margin-top: 60px;
+}
+
+section {
+    min-height: 100vh;
+    padding: 100px 30px;
+    box-sizing: border-box;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Foto de perfil */
+#sobre img {
+    width: 180px;
+    border-radius: 50%;
+    display: block;
+    margin-bottom: 20px;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    gap: 10px;
+}
+
+form input, form textarea, form button {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    background: #333;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+form button:hover {
+    background: #555;
+}
+
+/* Classes - Tema Escuro (Dark Mode) */
+body.dark {
+    background: #222;
+    color: white;
+}
+
+body.dark section {
+    border-bottom: 1px solid #444;
+}
+
+body.dark form input, body.dark form textarea {
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+body.dark form button {
+    background: #fff;
+    color: #222;
+}
+
+/* Parte de Responsividade */
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    section {
+        padding: 140px 20px 60px 20px;
+    }
+}
+
+section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+section p {
+    text-align: justify;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+h1 {
+    margin-bottom: 25px;
+}
+
+h3 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
